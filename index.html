@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Osama Zahran — Full-Stack Engineer · Resume</title>
+<meta name="description" content="Resume of Mohamed Osama Zahran, Full-Stack Engineer (React/Next.js, NestJS, ASP.NET Core, applied AI) in Cairo, Egypt.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohamed Osama Zahran",
+  "jobTitle": "Full-Stack Engineer",
+  "email": "mailto:info@mzahran.tech",
+  "url": "https://resume.mzahran.tech",
+  "sameAs": [
+    "https://github.com/Zahrannnn",
+    "https://linkedin.com/in/zahran-numberone",
+    "https://mzahran.tech"
+  ],
+  "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Shorouk Academy" },
+  "knowsAbout": ["React", "Next.js", "TypeScript", "NestJS", "ASP.NET Core", "LangGraph", "AI agents"]
+}
+</script>
+<style>
+  :root {
+    --bg: #0b0c0e; --card: #14161a; --line: #23262c; --text: #e8eaed;
+    --muted: #9aa0a8; --accent: #7dd3fc; --accent2: #a7f3d0;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font: 16px/1.65 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    max-width: 860px; margin: 0 auto; padding: 48px 20px 80px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { margin-bottom: 40px; }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); letter-spacing: -0.02em; }
+  .label { color: var(--accent); font-weight: 600; margin-top: 4px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; color: var(--muted); font-size: 0.92rem; }
+  .summary { margin-top: 18px; color: var(--text); }
+  section { margin-top: 40px; }
+  h2 {
+    font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--accent2); border-bottom: 1px solid var(--line); padding-bottom: 8px; margin-bottom: 18px;
+  }
+  .item { margin-bottom: 22px; }
+  .item-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
+  .item-title { font-weight: 700; }
+  .item-org { color: var(--accent); }
+  .item-meta { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
+  ul { margin: 8px 0 0 1.2em; color: var(--muted); }
+  li { margin-bottom: 6px; }
+  li strong, .item p strong { color: var(--text); font-weight: 600; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag {
+    font-size: 0.75rem; color: var(--accent); background: #101c26;
+    border: 1px solid #1d3a4d; border-radius: 999px; padding: 2px 10px;
+  }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .skill h3 { font-size: 0.9rem; color: var(--text); margin-bottom: 6px; }
+  .skill p { color: var(--muted); font-size: 0.88rem; }
+  footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .print-note { display: none; }
+  @media print {
+    body { background: #fff; color: #111; max-width: none; padding: 0; }
+    a { color: #0369a1; }
+    :root { --text: #111; --muted: #444; --line: #ddd; }
+    .tag { background: #f0f9ff; border-color: #bae6fd; color: #0369a1; }
+    footer .no-print { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Mohamed Osama Zahran</h1>
+  <div class="label">Full-Stack Engineer</div>
+  <div class="contact">
+    <span>📍 Cairo, Egypt</span>
+    <a href="mailto:info@mzahran.tech">info@mzahran.tech</a>
+    <a href="tel:+201092088922">+20 109 208 8922</a>
+    <a href="https://github.com/Zahrannnn">github.com/Zahrannnn</a>
+    <a href="https://linkedin.com/in/zahran-numberone">linkedin/zahran-numberone</a>
+    <a href="https://mzahran.tech">mzahran.tech</a>
+  </div>
+  <p class="summary">
+    Full-Stack Engineer with <strong>2+ years</strong> building production web applications end-to-end:
+    React/Next.js frontends backed by NestJS and ASP.NET Core APIs, with applied AI (LLM tool-calling
+    agents, voice pipelines, NLP services). Delivering 4+ production systems at RICOH Europe alongside
+    client products across e-commerce, healthcare, CRM, and fintech. Open-source contributor to shadcn/ui.
+  </p>
+</header>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Front-End Developer · <span class="item-org">RICOH Europe (CORELIA)</span></span>
+      <span class="item-meta">Nov 2025 – Present · Maadi, Cairo</span>
+    </div>
+    <ul>
+      <li>Deliver <strong>4 production frontend systems in parallel</strong> for cross-regional European operations — real-time tailgating detection, 3D building viewer, invoice management, NLP tooling — meeting European compliance standards.</li>
+      <li>Collaborate daily with multicultural, cross-functional teams in a corporate European environment.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Front-End Developer · <span class="item-org">NedSwiss</span></span>
+      <span class="item-meta">Feb 2025 – Nov 2025 · Remote, Switzerland</span>
+    </div>
+    <ul>
+      <li>Built a <strong>multilingual admin/staff CRM dashboard</strong> (Next.js 15, TanStack Table/Query, Recharts) with role-based navigation and real-time cache invalidation.</li>
+      <li>Developed the marketing website with advanced scroll animations (GSAP, Lenis), next-intl i18n routing, Zod-validated lead capture, and Turbopack optimization.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Frontend Lead · <span class="item-org">GDSC – Shorouk Academy</span></span>
+      <span class="item-meta">Aug 2023 – Jun 2025 · Shorouk City</span>
+    </div>
+    <ul>
+      <li>Led the frontend track of the Google Developer Student Club — React, Next.js, and TypeScript workshops for <strong>50+ students</strong>.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Open Source</h2>
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Contributor · <span class="item-org">shadcn/ui</span></span>
+      <span class="item-meta">2026</span>
+    </div>
+    <ul>
+      <li><a href="https://github.com/shadcn-ui/ui/pull/11831">PR #11831</a> — CLI no longer overwrites a customized <code>lib/utils.ts</code> on init (guard generalized beyond Laravel), with on-disk regression tests.</li>
+      <li><a href="https://github.com/shadcn-ui/ui/pull/11832">PR #11832</a> — fixed <code>Select</code> trigger overflow with long values (flexbox min-width:auto root cause), fix applied across all registry bases.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Medical System — Gov Healthcare Insurance Portal</span>
+      <span class="item-meta">Aug 2026</span>
+    </div>
+    <p>Production government healthcare portal (citizen, doctor, admin portals; live on Vercel) — contributed the majority of commits as a 2-dev team: full admin verification workflow (4 phases), doctor clinical workspace, citizen insurance experience on OpenAPI contracts with role-based auth.</p>
+    <div class="tags"><span class="tag">Next.js 16</span><span class="tag">React 19</span><span class="tag">TanStack Query</span><span class="tag">Zod</span><span class="tag">AR/EN RTL</span><span class="tag">Shadcn/Radix</span><span class="tag">Vitest</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">agentic-shop — Agentic AI Shopping System</span>
+      <span class="item-meta">Aug 2026</span>
+    </div>
+    <p>Multi-agent shopping pipeline (LangGraph): one-sentence goal → ranked products, conversational answer, validated UI plan over SSE streaming. Deterministic scorer with Pydantic v2; <strong>390 passing tests</strong> (224 backend + 166 frontend); real-LLM swap-in ready.</p>
+    <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">Pydantic v2</span><span class="tag">SSE</span><span class="tag">Next.js 16</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Nabdh Platform — Home Nursing Marketplace Backend</span>
+      <span class="item-meta">Jun 2026 – Present</span>
+    </div>
+    <p>Modular-monolith backend for an Egyptian home-nursing marketplace: auth, booking, payment, chat, notifications — serving patient/nurse Flutter apps and a React admin. Geospatial matching (MongoDB 2dsphere), WebSocket chat, MinIO S3 media.</p>
+    <div class="tags"><span class="tag">NestJS 10</span><span class="tag">MongoDB 2dsphere</span><span class="tag">WebSocket</span><span class="tag">MinIO S3</span><span class="tag">Docker</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">OZ Uniform Store — Full-Stack Client Product</span>
+      <span class="item-meta">Jul – Aug 2026 · in production</span>
+    </div>
+    <p>Arabic-first RTL e-commerce for a school-uniform retailer: catalog, COD checkout, Bosta courier shipping, per-order token tracking URLs. Built the .NET 10 backend: JWT, Hangfire jobs, FluentValidation, audit logging.</p>
+    <div class="tags"><span class="tag">Next.js 16</span><span class="tag">Tailwind v4</span><span class="tag">.NET 10</span><span class="tag">EF Core 10</span><span class="tag">SQL Server</span><span class="tag">Hangfire</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Wasla CRM — Multi-Tenant SaaS <span class="item-meta">(Graduation Project)</span></span>
+      <span class="item-meta">Nov 2025 – Jun 2026</span>
+    </div>
+    <p>Full CRM platform: multi-tenant JWT auth with per-user permissions, SignalR real-time notifications, Hangfire jobs — plus an AI layer: Llama-3.3/Qwen tool-calling backend and toxicity moderation (DistilBERT/DeHateBERT) at <strong>sub-100ms</strong> on high-confidence predictions.</p>
+    <div class="tags"><span class="tag">Next.js 15</span><span class="tag">ASP.NET Core 8</span><span class="tag">FastAPI</span><span class="tag">SignalR</span><span class="tag">HuggingFace</span><span class="tag">Stripe</span><span class="tag">Paymob</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Gym Management API</span>
+      <span class="item-meta">Aug 2026</span>
+    </div>
+    <p>Gym subscription API with cryptographic QR check-in: atomic session deduction under concurrency (SQL applocks + conditional updates), RFC 7807 errors, structured logging, xUnit suite.</p>
+    <div class="tags"><span class="tag">ASP.NET Core 8</span><span class="tag">EF Core</span><span class="tag">SQL Server</span><span class="tag">xUnit</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">RICOH Production Work — CORELIA</span>
+      <span class="item-meta">Nov 2025 – Present</span>
+    </div>
+    <p>Tailgating Detection (live MJPEG, license-plate OCR, audit trails) · 3D Building &amp; Space Viewer (Dollhouse/Panorama/Split, room-aware navigation) · AGL Invoice Management (RHF+Zod, CV+AI pipeline) · Qalam Vision (Arabic NLP keyword extraction, Label Studio).</p>
+    <div class="tags"><span class="tag">React 18/19</span><span class="tag">Redux Toolkit</span><span class="tag">React Three Fiber</span><span class="tag">GSAP</span><span class="tag">Framer Motion</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">CyrusLearn — Interactive Learning Platform <span class="item-meta">(WE Innovative Hackathon)</span></span>
+      <span class="item-meta">Mar – Apr 2026</span>
+    </div>
+    <p>E-learning platform with 3D interactive labs, learning paths, quiz engine, collaborative rooms, Google OAuth, subscriptions, admin dashboard.</p>
+    <div class="tags"><span class="tag">React 19</span><span class="tag">React Three Fiber</span><span class="tag">Redux Toolkit</span></div>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">AI-Powered Translation Platform <span class="item-meta">(Freelance)</span></span>
+      <span class="item-meta">2024</span>
+    </div>
+    <p>Multilingual translation product (AR/EN/FR) with Paymob billing, daily-quota credits, admin monitoring, blog module.</p>
+    <div class="tags"><span class="tag">Next.js</span><span class="tag">next-intl</span><span class="tag">Paymob</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill"><h3>Languages</h3><p>TypeScript · JavaScript (ES6+) · C# · Python · SQL</p></div>
+    <div class="skill"><h3>Frontend</h3><p>React · Next.js · Redux Toolkit · Zustand · TanStack Query/Table/Form · React Three Fiber</p></div>
+    <div class="skill"><h3>Backend</h3><p>NestJS · ASP.NET Core · EF Core · MongoDB · SQL Server · PostgreSQL · Prisma · SignalR · WebSockets · Hangfire</p></div>
+    <div class="skill"><h3>AI &amp; Integrations</h3><p>LangGraph multi-agent pipelines · LLM tool-calling + SSE · HuggingFace (Llama 3, Qwen 2.5, Whisper, DistilBERT) · Gemini · Redis</p></div>
+    <div class="skill"><h3>Styling &amp; UI</h3><p>Tailwind CSS v4 · Shadcn/Radix UI · Ant Design · Framer Motion · GSAP · RTL + next-intl · WCAG</p></div>
+    <div class="skill"><h3>Tools &amp; Practices</h3><p>Git · Docker · Vitest · xUnit · Zod · OpenAPI · Stripe · Paymob · Bosta · MinIO S3 · NextAuth/JWT · Agile</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">BSc Computer Science · <span class="item-org">Shorouk Academy</span></span>
+      <span class="item-meta">Cairo · GPA 3.8/4.0</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Data: <a href="/resume.json">resume.json</a> · <a href="/llms.txt">llms.txt</a> · <a href="/agents.json">agents.json</a></span>
+  <span class="no-print">Updated Sep 2026 · <a href="javascript:window.print()">Print / Save PDF</a></span>
+</footer>
+
+</body>
+</html>
