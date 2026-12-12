@@ -28,7 +28,7 @@
         "url": "https://mzahran.tech"
       }
     ],
-    "summary": "Full Stack Engineer shipping six production enterprise systems in parallel at RICOH Europe (CORELIA program), end to end: React 19 and Next.js front ends backed by NestJS and ASP.NET Core services, SQL Server, PostgreSQL, and MongoDB, plus agentic AI systems (LangGraph pipelines, LLM tool-calling with SSE streaming) gated by automated test suites (504 and 409 tests on the latest two platforms). Arabic-first RTL product craft as a native speaker. Solo founder of Nuvayro, a software solutions studio delivering fixed-scope web, mobile-first, e-commerce, brand, and AI products. Open-source contributor to shadcn/ui."
+    "summary": "Full Stack Engineer shipping six production enterprise systems in parallel at RICOH Europe (CORELIA program), end to end: React 19 and Next.js front ends backed by NestJS and ASP.NET Core services, SQL Server, PostgreSQL, and MongoDB, plus agentic AI systems (LangGraph pipelines, LLM tool-calling with SSE streaming) gated by automated test suites (504 and 409 tests on the latest two platforms). Arabic-first RTL product craft as a native speaker. Open-source contributor to shadcn/ui."
   },
   "work": [
     {
@@ -38,23 +38,13 @@
       "location": "Maadi, Cairo",
       "highlights": [
         "Ship six production enterprise systems in parallel under the CORELIA program, owning delivery end to end from technical design through deployment and stabilization.",
+        "Full-stack ownership on a Blazor Server supplier-invoice control platform (.NET 9, PostgreSQL, LinqToDB, FluentMigrator): a 29-definition control catalog with an async job engine, three audited multi-provider phases, and a custom Tailwind v4 design system with a bUnit/xUnit FE test suite.",
         "Tailgating Detection System: real-time anomaly dashboard with live MJPEG streaming and license-plate OCR workflows (React, Redux Toolkit, TanStack Query).",
         "3D Building & Space Viewer: multi-mode 3D viewer (Dollhouse / Panorama / Split) with room-aware navigation (React 19, React Three Fiber).",
         "AGL Invoice Management: OCR-backed invoice verification pipeline over SharePoint and AS400.",
         "RicohFacturation: supplier invoice control platform (Blazor WebAssembly, ASP.NET Core, PostgreSQL, Docker Compose).",
         "Qalam Vision: Arabic/multilingual NLP keyword-extraction interface integrating Label Studio.",
         "Authored the team's Next.js frontend platform: typed routes, Zod guards, Vitest/Playwright, Docker behind Nginx via GitLab CI."
-      ]
-    },
-    {
-      "name": "Nuvayro — Software Solutions (solo founder)",
-      "position": "Founder & Full Stack Engineer",
-      "startDate": "2026-10-01",
-      "location": "Cairo, Egypt",
-      "highlights": [
-        "Deliver fixed-scope client products with signed specifications before build: web platforms, mobile-first field tools, e-commerce with Stripe/Paymob payments, brand identity systems, and AI-powered features.",
-        "Shipped a UN/UNIDO-affiliated government M&E platform (with the MAC-Egypt program) carrying 400+ automated tests gating CI/CD, plus a nationwide workshop registry.",
-        "Live at nuvayro.mzahran.tech with machine-readable llms.txt and agents.json surfaces."
       ]
     },
     {
@@ -93,7 +83,7 @@
     {
       "name": "MAC-Egypt — UNIDO/NOU/EED Monitoring & Evaluation Platform",
       "startDate": "2026-10-01",
-      "description": "Solo-built digital assessment and monitoring platform for Egypt's mobile air-conditioning servicing sector under the UNIDO/NOU/EED program, delivered through Nuvayro: mobile field surveys with photo evidence, machine-scored workshop selection, training and equipment-delivery tracking, and bilingual Arabic/English reporting. 409 automated tests gate the CI/CD pipeline. Live in production at rac-egypt.mzahran.tech.",
+      "description": "Built a digital assessment and monitoring platform for Egypt's mobile air-conditioning servicing sector under the UNIDO/NOU/EED program: mobile field surveys with photo evidence, machine-scored workshop selection, training and equipment-delivery tracking, and bilingual Arabic/English reporting. 409 automated tests gate the CI/CD pipeline. Live in production at rac-egypt.mzahran.tech.",
       "highlights": [
         "Next.js 16",
         "React 19",
@@ -102,6 +92,166 @@
         "ASP.NET Core 8",
         "SQL Server",
         "CI/CD"
+      ]
+    },
+    {
+      "name": "Tailgating Detection System — Real-Time Surveillance Dashboard",
+      "startDate": "2025-11-01",
+      "description": "Real-time anomaly dashboard for physical-security operations: live MJPEG channel streaming, license-plate OCR workflows, anomaly and history views, role-based access, and audit trails. JWT authentication with token refresh wired across three REST APIs (surveillance v6, license-plate OCR, MOT) with OpenAPI-documented contracts; authored the system's frontend architecture and API-reference docs. Redux Toolkit for global UI state, TanStack Query for server state across all three APIs.",
+      "highlights": [
+        "React 18",
+        "TypeScript",
+        "Redux Toolkit",
+        "TanStack Query",
+        "Zod",
+        "Shadcn UI",
+        "MJPEG"
+      ]
+    },
+    {
+      "name": "AGL Invoices Processor — OCR Invoice Verification Pipeline",
+      "startDate": "2026-01-01",
+      "description": "Eliminates manual data entry for incoming invoices: downloads scanned invoices from SharePoint or accepts uploads and email scans, runs an OCR pipeline, formats output into JSON and the legacy CFFFRE format, and lets the team verify document against parsed data side by side before automatic ingestion into the AS400 API. Built a multi-document workbench (tabbed editor with inline PDF viewer, split-view/fullscreen, document classification dialog, job-status timeline) handling BOL documents too, plus AS400 ingestion screens with formatted data tables and summary panels. Feature-driven architecture with a documented recipe for adding domains.",
+      "highlights": [
+        "React 19",
+        "TypeScript",
+        "TanStack Query",
+        "React Hook Form + Zod",
+        "Vitest",
+        "SharePoint",
+        "AS400",
+        "OCR"
+      ]
+    },
+    {
+      "name": "3D Building & Space Viewer — Multi-Mode Property Walkthrough",
+      "startDate": "2025-11-01",
+      "description": "Multi-mode 3D viewer for building walkthroughs: Dollhouse (whole-building overview), Panorama (room-level immersive), and Split (side-by-side comparison) modes with room-aware navigation and animated overlays. Delta construction feature compares a property across capture dates to visualize construction progress over time. Progressive panorama loading and preloading keep large captures responsive; camera transitions and UI motion via GSAP and Framer Motion. Paired with a model catalog frontend (upload, model cards, auth) so capture teams publish walkthroughs without touching the 3D code.",
+      "highlights": [
+        "React 19",
+        "React Three Fiber 9",
+        "three.js",
+        "drei",
+        "GSAP",
+        "Framer Motion",
+        "Redux Toolkit"
+      ]
+    },
+    {
+      "name": "Qalam Vision — Arabic/Multilingual NLP Keyword Extraction Interface",
+      "startDate": "2026-01-01",
+      "description": "Frontend for an Arabic/multilingual NLP keyword-extraction service: drag-and-drop document upload, processing-status polling, and a rendered extraction result section with feature-level breakdowns. Markdown renderer keeps long model output structured; react-joyride onboarding walks new users through upload → extract → review. Integrates with a Label Studio annotation workspace so extracted keywords are reviewed by the labeling team before model training.",
+      "highlights": [
+        "React 18",
+        "TypeScript",
+        "Tailwind",
+        "react-dropzone",
+        "react-markdown",
+        "Label Studio"
+      ]
+    },
+    {
+      "name": "RicohFacturation — Supplier Invoice Control Platform",
+      "startDate": "2025-11-01",
+      "description": "French-first supplier invoice control platform for a European logistics operation: login with password recovery and optional Microsoft sign-in, user/role administration with transactional audit, dashboard, tariff contract import, and monthly file import with import gating and contrôles; UI fully localized FR/EN. Built a 29-definition invoice control catalog with an async job execution engine; implemented calculators C1 and C2 behind an explicit rules-approved deployment gate (no invented KPIs, unavailable values stay null). Shipped multi-provider support in three audited phases with ADRs: provider catalog CRUD, provider-scoped imports and tariffs, and provider-aware control execution via an additive migration making every job/result/detail row derive its provider from an immutable parent job. Frontend on a custom design system with Tailwind v4, covered by a bUnit/xUnit FE test suite.",
+      "highlights": [
+        "Blazor Server",
+        ".NET 9",
+        "ASP.NET Core",
+        "LinqToDB",
+        "FluentMigrator",
+        "PostgreSQL",
+        "Tailwind CSS v4",
+        "bUnit/xUnit",
+        "Docker Compose",
+        "FR/EN i18n"
+      ]
+    },
+    {
+      "name": "Meapal LogBook — Activity Platform for RICOH/Corelia Teams",
+      "startDate": "2026-09-01",
+      "description": "Daily activity log for RICOH/Corelia teams: calendar-driven pay-period tracking against the 160h period target with a pace marker, streak-target pacing, and weekly charts that open any day. Work streaks honor Fri/Sat rest days; recurring entry templates; reminders stay quiet on rest days. Three role surfaces (employee, project manager, admin) with team analytics and reports for PMs and full administration for admins. Optimistic-everything UX: instant CRUD with 5-second undo toasts, localStorage auto-save with crash recovery, per-browser draft resumption, no global spinners, no confirm dialogs. Ships as an nginx-served Docker image with SPA fallback.",
+      "highlights": [
+        "React 19",
+        "Vite",
+        "TypeScript",
+        "TanStack Query",
+        "Tailwind CSS v4",
+        "Zod 4",
+        "shadcn/ui",
+        "Sonner"
+      ]
+    },
+    {
+      "name": "CORELIA Next Boilerplate — Team Frontend Platform (authored)",
+      "startDate": "2025-11-01",
+      "description": "Authored the team's base for CORELIA product frontends: Next.js 16 App Router with Cache Components, React Compiler, and standalone output; feature-first folders with a scaffolder CLI; typed routes with (app)/(auth)/(public) route groups; Zod 4 at env, form, and risky-API boundaries; Vitest 4 + Testing Library + jsdom configured, per-project Playwright; AGENTS.md + agent-playbook and a single `npm run verify` gate before handoff; Husky lint-staged; Docker behind Nginx via GitLab CI. Paired with a matching setup-vite template so client-side projects share the same conventions.",
+      "highlights": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript 5",
+        "Tailwind v4",
+        "Zod 4",
+        "Vitest 4",
+        "Playwright",
+        "GitLab CI",
+        "Docker"
+      ]
+    },
+    {
+      "name": "ricoh-workflow — Portable Agent Development Workflow (internal tooling)",
+      "startDate": "2026-01-01",
+      "description": "Built a portable, agent-neutral development workflow used across the team: four phases (Plan → Specify → Decide → See It) with completion gates, a learning loop, super-agent orchestration, and impeccable UI/UX routing. Ships an AGENTS.md law file, 13 document templates (PRD, SDD, ADR, OpenAPI, STRIDE, runbook, lessons), a vendored security-audit skill, and idempotent device installers that land skills in the cross-agent ~/.agents/skills standard.",
+      "highlights": [
+        "Agent-neutral playbooks",
+        "AGENTS.md",
+        "ADR/PRD/SDD templates",
+        "PowerShell/Bash installers"
+      ]
+    },
+    {
+      "name": "OZ Uniform Store — Full-Stack Client Product",
+      "startDate": "2026-07-01",
+      "endDate": "2026-08-01",
+      "description": "Arabic-first RTL e-commerce storefront for a school-uniform retailer: school/grade catalog, cart, cash-on-delivery checkout, Bosta courier shipping, and per-order token tracking URLs. Built the .NET 10 backend: JWT auth, Hangfire background jobs (auto-cancel orders, email), FluentValidation, Bosta shipping integration, and audit logging; deployed to production.",
+      "highlights": [
+        "Next.js 16",
+        "React 19",
+        "Tailwind CSS v4",
+        "TanStack Form + Zod 4",
+        ".NET 10 Web API",
+        "EF Core 10",
+        "SQL Server",
+        "Hangfire"
+      ]
+    },
+    {
+      "name": "Wasla CRM — Multi-Tenant SaaS (Graduation Project)",
+      "startDate": "2025-11-01",
+      "endDate": "2026-06-01",
+      "description": "Full CRM platform spanning frontend, .NET 8 backend, and two AI microservices: multi-tenant JWT auth with per-user permissions, SignalR real-time notifications, Hangfire scheduled jobs. AI layer: Llama-3.3/Qwen tool-calling backend, and toxicity moderation (DistilBERT / DeHateBERT) with sub-100ms latency on high-confidence predictions.",
+      "highlights": [
+        "Next.js 15",
+        "ASP.NET Core 8",
+        "FastAPI",
+        "SignalR",
+        "Hangfire",
+        "Stripe",
+        "Paymob",
+        "HuggingFace"
+      ]
+    },
+    {
+      "name": "Nabdh Platform — Home Nursing Marketplace Backend",
+      "startDate": "2026-06-01",
+      "description": "Engineered the modular-monolith backend for an Egyptian home-nursing marketplace: auth, booking, payment, chat, and notification modules serving patient and nurse Flutter apps as well as a React admin panel. Geospatial matching with MongoDB 2dsphere indexes, real-time WebSocket chat, and S3-compatible media storage via MinIO.",
+      "highlights": [
+        "NestJS 10",
+        "TypeScript",
+        "MongoDB 7 (2dsphere geospatial)",
+        "WebSocket",
+        "MinIO S3",
+        "Docker"
       ]
     },
     {
@@ -123,19 +273,6 @@
       ]
     },
     {
-      "name": "Nabdh Platform — Home Nursing Marketplace Backend",
-      "startDate": "2026-06-01",
-      "description": "Engineered the modular-monolith backend for an Egyptian home-nursing marketplace: auth, booking, payment, chat, and notification modules serving patient and nurse Flutter apps as well as a React admin panel. Geospatial matching with MongoDB 2dsphere indexes, real-time WebSocket chat, and S3-compatible media storage via MinIO.",
-      "highlights": [
-        "NestJS 10",
-        "TypeScript",
-        "MongoDB 7 (2dsphere geospatial)",
-        "WebSocket",
-        "MinIO S3",
-        "Docker"
-      ]
-    },
-    {
       "name": "agentic-shop — Agentic AI Shopping System",
       "startDate": "2026-08-01",
       "description": "Built a multi-agent shopping pipeline (LangGraph) that turns a one-sentence goal into ranked products, a conversational answer, and a validated UI plan rendered client-side over SSE streaming. Deterministic product scorer with Pydantic v2 contracts; fully offline mock mode with 504 passing tests; real-LLM swap-in ready.",
@@ -150,22 +287,6 @@
       ]
     },
     {
-      "name": "OZ Uniform Store — Full-Stack Client Product",
-      "startDate": "2026-07-01",
-      "endDate": "2026-08-01",
-      "description": "Arabic-first RTL e-commerce storefront for a school-uniform retailer: school/grade catalog, cart, cash-on-delivery checkout, Bosta courier shipping, and per-order token tracking URLs. Built the .NET 10 backend: JWT auth, Hangfire background jobs (auto-cancel orders, email), FluentValidation, Bosta shipping integration, and audit logging; deployed to production.",
-      "highlights": [
-        "Next.js 16",
-        "React 19",
-        "Tailwind CSS v4",
-        "TanStack Form + Zod 4",
-        ".NET 10 Web API",
-        "EF Core 10",
-        "SQL Server",
-        "Hangfire"
-      ]
-    },
-    {
       "name": "Gym Management API",
       "startDate": "2026-08-01",
       "description": "Single-tenant gym subscription API with cryptographic QR check-in: atomic session deduction under concurrency (SQL applocks + conditional updates), preventing negative balances. Time-based and per-sale session-credit subscriptions, RFC 7807 errors with machine-readable reason codes, structured logging, health checks, and an xUnit test suite.",
@@ -175,35 +296,6 @@
         "SQL Server",
         "xUnit",
         "Swagger/OpenAPI"
-      ]
-    },
-    {
-      "name": "RICOH Production Work — CORELIA",
-      "startDate": "2025-11-01",
-      "description": "Tailgating Detection System: real-time anomaly dashboard with live MJPEG streaming, license-plate OCR, role-based access, and audit trails (React 18, Redux Toolkit, TanStack Query, Shadcn UI). 3D Building & Space Viewer: multi-mode 3D viewer (Dollhouse / Panorama / Split) with room-aware navigation, animated overlays, and progressive panorama loading (React 19, React Three Fiber, GSAP, Framer Motion). AGL Invoice Management: full invoice lifecycle with React Hook Form + Zod integrated with CV team and AI Team for the full pipeline. Qalam Vision: Arabic/multilingual NLP keyword-extraction interface integrating Label Studio.",
-      "highlights": [
-        "React 18/19",
-        "Redux Toolkit",
-        "TanStack Query",
-        "React Three Fiber",
-        "GSAP",
-        "Framer Motion"
-      ]
-    },
-    {
-      "name": "Wasla CRM — Multi-Tenant SaaS (Graduation Project)",
-      "startDate": "2025-11-01",
-      "endDate": "2026-06-01",
-      "description": "Full CRM platform spanning frontend, .NET 8 backend, and two AI microservices: multi-tenant JWT auth with per-user permissions, SignalR real-time notifications, Hangfire scheduled jobs. AI layer: Llama-3.3/Qwen tool-calling backend, and toxicity moderation (DistilBERT / DeHateBERT) with sub-100ms latency on high-confidence predictions.",
-      "highlights": [
-        "Next.js 15",
-        "ASP.NET Core 8",
-        "FastAPI",
-        "SignalR",
-        "Hangfire",
-        "Stripe",
-        "Paymob",
-        "HuggingFace"
       ]
     },
     {

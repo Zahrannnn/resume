@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohamed Osama Zahran — Full Stack Engineer · Resume</title>
-<meta name="description" content="Resume of Mohamed Osama Zahran, Full Stack Engineer shipping six production systems at RICOH Europe; founder of Nuvayro. React/Next.js, NestJS, ASP.NET Core, applied AI. Cairo, Egypt.">
+<meta name="description" content="Resume of Mohamed Osama Zahran, Full Stack Engineer shipping six production systems at RICOH Europe. React/Next.js, NestJS, ASP.NET Core, applied AI. Cairo, Egypt.">
 <link rel="canonical" href="https://resume.mzahran.tech/" />
 <meta property="og:title" content="Mohamed Osama Zahran — Full Stack Engineer" />
-<meta property="og:description" content="Resume: six production systems at RICOH Europe, agentic AI systems, Arabic-first RTL, founder of Nuvayro." />
+<meta property="og:description" content="Resume: six production systems at RICOH Europe, agentic AI systems, Arabic-first RTL." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://resume.mzahran.tech/" />
 <meta name="twitter:card" content="summary" />
@@ -23,8 +23,7 @@
   "sameAs": [
     "https://github.com/Zahrannnn",
     "https://linkedin.com/in/zahran-numberone",
-    "https://mzahran.tech",
-    "https://nuvayro.mzahran.tech"
+    "https://mzahran.tech"
   ],
   "address": { "@type": "PostalAddress", "addressLocality": "Cairo", "addressCountry": "EG" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Shorouk Academy" },
@@ -140,25 +139,13 @@
 
   <div class="item">
     <div class="item-head">
-      <span class="item-title">Nuvayro — Software Solutions <span class="loc">— Cairo</span></span>
-      <span class="item-date">Oct 2026 – Present</span>
-    </div>
-    <div class="item-sub">Founder &amp; Full Stack Engineer</div>
-    <ul>
-      <li>Solo-founded a software solutions studio delivering fixed-scope client products with signed specifications before build: web platforms, mobile-first field tools, e-commerce with Stripe/Paymob payments, brand identity systems, and AI-powered features.</li>
-      <li>Shipped a government assessment and monitoring platform for a UNIDO/NOU/EED program end to end (see MAC-Egypt below) carrying 400+ automated tests gating a GitHub Actions deploy pipeline shipping to production.</li>
-      <li>Live at <a href="https://nuvayro.mzahran.tech">nuvayro.mzahran.tech</a> with machine-readable <a href="https://nuvayro.mzahran.tech/llms.txt">llms.txt</a> and agents.json surfaces.</li>
-    </ul>
-  </div>
-
-  <div class="item">
-    <div class="item-head">
       <span class="item-title">RICOH Europe <span class="loc">— Maadi, Cairo</span></span>
       <span class="item-date">Nov 2025 – Present</span>
     </div>
     <div class="item-sub">Full Stack Engineer</div>
     <ul>
       <li>Own full-stack delivery across six production enterprise systems in parallel (CORELIA program, cross-regional European teams): technical design through implementation, testing, deployment and stabilization.</li>
+      <li>Full-stack ownership on a Blazor Server supplier-invoice control platform (.NET 9, PostgreSQL, LinqToDB, FluentMigrator): a 29-definition control catalog with an async job engine, three audited multi-provider phases, and a custom Tailwind v4 design system with a bUnit/xUnit FE test suite.</li>
       <li>Collaborate with designers daily: translate wireframes and mockups into pixel-perfect responsive interfaces, prototype new interactions, and feed implementation constraints back into design; authored the team's Next.js boilerplate (typed routes, feature scaffolding, Zod guards, Vitest/Playwright, GitLab CI) and wrote the surveillance system's frontend architecture and API-reference docs.</li>
       <li>Profile and optimize production front ends so dense dashboards stay smooth under live data load: bundle analysis, code splitting, virtualized tables, and memoization.</li>
       <li>Work with Claude Code and Codex coding agents daily: review, test, and validate AI-generated code, understand every line, and gate merges on CI test suites.</li>
@@ -225,23 +212,66 @@
       <span class="item-title">Tailgating Detection System — Real-Time Surveillance Dashboard</span>
       <span class="item-date">Nov 2025 – Present</span>
     </div>
-    <div class="stack">React 18, TypeScript, Vite, Redux Toolkit, TanStack Query, Zod, Shadcn UI, MJPEG</div>
+    <div class="stack">React 18, TypeScript, Vite, Redux Toolkit, TanStack Query, Zod, Shadcn UI, MJPEG streaming</div>
     <ul>
-      <li>Real-time anomaly dashboard: live MJPEG channel streaming, license-plate OCR workflows, anomaly and history views, role-based access, and audit trails for physical-security operations.</li>
-      <li>JWT authentication with token refresh wired across three REST APIs (surveillance v6, license-plate OCR, MOT) with OpenAPI-documented contracts; authored the system's frontend architecture and API-reference documentation.</li>
+      <li>Real-time anomaly dashboard for physical-security operations: live MJPEG channel streaming, license-plate OCR workflows, anomaly and history views, role-based access, and audit trails.</li>
+      <li>JWT authentication with token refresh wired across three REST APIs (surveillance v6, license-plate OCR, MOT) with OpenAPI-documented contracts; authored the system's frontend architecture diagram and API-reference documentation.</li>
       <li>State handled by concern: Redux Toolkit for global UI state, TanStack Query for server state across all three APIs, keeping caching, retries, and invalidation at the query layer.</li>
     </ul>
   </div>
 
   <div class="item">
     <div class="item-head">
-      <span class="item-title">CORELIA Next Boilerplate — Team Frontend Platform (authored)</span>
+      <span class="item-title">AGL Invoices Processor — OCR Invoice Verification Pipeline</span>
+      <span class="item-date">2026</span>
+    </div>
+    <div class="stack">React 19, TypeScript, Vite, TanStack Query, React Hook Form + Zod, Axios, Sonner, Vitest, feature-driven architecture</div>
+    <ul>
+      <li>Eliminates manual data entry for incoming invoices. Pipeline: download scanned invoices from SharePoint or accept direct uploads and email scans, run them through an OCR pipeline, format raw output into JSON and the legacy CFFFRE format, and let the team verify the document against parsed data side by side before automatic ingestion into the AS400 API.</li>
+      <li>Built a multi-document workbench: tabbed editor with inline PDF viewer, split-view and fullscreen modes, a side-by-side verification layout, document classification dialog with loading overlay, and a job-status timeline; also handles BOL (bill of lading) documents alongside invoices.</li>
+      <li>AS400 ingestion screens with a formatted data table, invoice summary panel, reference selectors, and stat cards; formatters and helpers for the legacy AS400 payload shape live in feature-scoped utils.</li>
+      <li>Feature-driven architecture (features/invoices owns api, components, hooks, types, utils, constants) with a documented recipe for adding new domains so any developer can extend the system consistently.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">3D Building &amp; Space Viewer — Multi-Mode Property Walkthrough</span>
       <span class="item-date">Nov 2025 – Present</span>
     </div>
-    <div class="stack">Next.js 16, React 19, TypeScript strict, Tailwind v4, Zod 4, Vitest + Playwright, Docker + Nginx via GitLab CI</div>
+    <div class="stack">React 19, TypeScript, Vite, React Three Fiber 9, three.js, drei, GSAP, Framer Motion, Redux Toolkit</div>
     <ul>
-      <li>Authored the team's base for product frontends: App Router typed routes, React Compiler, feature scaffolder CLI (npm run corelia -- feature), and Zod guards at env, form, and risky-API boundaries.</li>
-      <li>Ships configured Vitest + Testing Library, per-project Playwright, an AGENTS.md + agent-playbook with a single verify gate before handoff, and Docker-behind-Nginx deployment through GitLab CI.</li>
+      <li>Multi-mode 3D viewer for building walkthroughs: Dollhouse (whole-building overview), Panorama (room-level immersive view), and Split (side-by-side comparison) modes with room-aware navigation and animated overlays.</li>
+      <li>Delta construction feature: compare a property across capture dates to visualize construction progress over time, with dedicated scene, controls, and services layers.</li>
+      <li>Progressive panorama loading and preloading so large captures stay responsive; camera transitions and UI motion handled with GSAP and Framer Motion.</li>
+      <li>Paired with a model catalog frontend (upload, model cards, auth, show-model page) so capture teams can publish walkthroughs to viewers without touching the 3D code.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">Qalam Vision — Arabic/Multilingual NLP Keyword Extraction Interface</span>
+      <span class="item-date">2026</span>
+    </div>
+    <div class="stack">React 18, TypeScript, Vite, Tailwind, Axios, react-dropzone, react-markdown, react-joyride, React Router</div>
+    <ul>
+      <li>Frontend for an Arabic/multilingual NLP keyword-extraction service: drag-and-drop document upload (PDF and office formats), processing-status polling, and a rendered extraction result section with feature-level breakdowns.</li>
+      <li>Markdown renderer for model output so long extraction reports keep structure; react-joyride onboarding tour walks new users through the upload → extract → review flow.</li>
+      <li>Integrates with a Label Studio annotation workspace so extracted keywords can be reviewed and corrected by the labeling team before they feed model training.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">RicohFacturation — Supplier Invoice Control Platform</span>
+      <span class="item-date">Nov 2025 – Present</span>
+    </div>
+    <div class="stack">Blazor Web App (.NET 9, Interactive Server), ASP.NET Core, LinqToDB, FluentMigrator, PostgreSQL, custom design system on Tailwind v4, bUnit/xUnit FE tests, Docker Compose</div>
+    <ul>
+      <li>French-first supplier invoice control platform for a European logistics operation: login with password recovery and optional Microsoft sign-in, user/role administration with transactional audit, dashboard, tariff contract import, and monthly file import (<i>Fichiers référentiels</i> / <i>prestataires</i>) with import gating and contrôles. UI fully localized FR/EN.</li>
+      <li>Built a 29-definition invoice control catalog with an async job execution engine (QUEUED → RUNNING → published results, exclusive-job policy per period). Implemented calculators C1 and C2 behind an explicit <i>rules-approved</i> deployment gate that refuses to run until business signs off the eligibility rule (422 <code>C1_RULES_NOT_APPROVED</code>); no invented KPIs, unavailable values like ConformityRate stay null.</li>
+      <li>Shipped multi-provider (multi-transporteur) support in three audited phases with ADRs: provider catalog CRUD (phase 1), provider-scoped imports and tariffs (2A/2B), and provider-aware control execution (2C) via an additive migration that makes every job, result, input, and detail row derive its provider from an immutable parent job, plus a partial unique index allowing only one active job per period/provider.</li>
+      <li>Frontend on a custom design system (no component library) with Tailwind v4: month-year picker, pagination window, status map, dashboard rail, and data-table gating, all covered by a bUnit/xUnit FE test suite; CI fails on a stale compiled <code>app.css</code>.</li>
     </ul>
   </div>
 
@@ -253,9 +283,35 @@
     <div class="stack">React 19, Vite, TypeScript, TanStack Query, Tailwind CSS v4, Zod 4, shadcn/ui, Sonner</div>
     <ul>
       <li>Daily activity log for RICOH/Corelia teams: calendar-driven pay-period tracking against the 160h period target with a pace marker showing where you should be today, streak-target pacing, and weekly charts that open any day they represent.</li>
-      <li>Work streaks honoring Fri/Sat rest days (never break the streak, working one counts it), personal task records raced against your own best day, and reminders that stay quiet on rest days.</li>
-      <li>Three role surfaces (employee, project manager, admin): employees log and track, project managers get team analytics and reports, admins administer projects and users.</li>
-      <li>Optimistic-everything UX: instant submits/edits/deletes with 5-second undo-toast windows, localStorage auto-save with crash-recovery prompts, and per-browser draft resumption. No global spinners, no confirm dialogs.</li>
+      <li>Work streaks honoring Fri/Sat rest days (they never break the streak, and working one counts), personal task records raced against your own best day, recurring entry templates with one-click duplication, and reminders that stay quiet on rest days.</li>
+      <li>Three role surfaces (employee, project manager, admin): employees log and track, project managers get team analytics and reports, admins administer projects, users, teams, and competencies; past periods close with their own totals.</li>
+      <li>Optimistic-everything UX: instant submits/edits/deletes with 5-second undo-toast windows, localStorage auto-save with crash-recovery prompts, and per-browser draft resumption. No global spinners, no confirm dialogs. Ships as an nginx-served Docker image with SPA fallback.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">CORELIA Next Boilerplate — Team Frontend Platform (authored)</span>
+      <span class="item-date">Nov 2025 – Present</span>
+    </div>
+    <div class="stack">Next.js 16 (App Router, Cache Components, React Compiler, standalone output), React 19, TypeScript 5 strict, Tailwind v4, Zod 4, Vitest 4 + Testing Library, Playwright, Husky + lint-staged, Docker + Nginx via GitLab CI</div>
+    <ul>
+      <li>Authored the team's base for CORELIA product frontends: feature-first folders under <code>src/features/&lt;name&gt;</code> with a scaffolder CLI (<code>npm run corelia -- feature &lt;name&gt;</code>), typed routes, route-group split ((app) / (auth) / (public)), a mock provider-agnostic login, protected dashboard and TanStack Form starters, and a route-handler health proxy for backend services.</li>
+      <li>Zod 4 at every boundary: the env contract (<code>.env.example</code> is the single source, nothing secret in <code>NEXT_PUBLIC_*</code>), form schemas, and guards on risky API responses.</li>
+      <li>Configured Vitest 4 + Testing Library + jsdom with example tests, per-project Playwright, an <code>AGENTS.md</code> + <code>docs/agent-playbook.md</code> for agent-assisted work, and a single <code>npm run verify</code> gate (lint, typecheck, tests, build) before any handoff; Husky runs lint-staged at pre-commit.</li>
+      <li>Paired with a matching <code>setup-vite</code> template so client-side projects share the same conventions without a server; moving between the two is not a rewrite.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="item-head">
+      <span class="item-title">ricoh-workflow — Portable Agent Development Workflow (internal tooling)</span>
+      <span class="item-date">2026</span>
+    </div>
+    <div class="stack">Agent-neutral markdown playbooks, 13 workflow doc templates, PowerShell/Bash installers, mermaid UML tooling</div>
+    <ul>
+      <li>Built a portable, agent-neutral development workflow used across the team: four phases (Plan → Specify → Decide → See It) with completion gates, a learning loop, super-agent orchestration, and impeccable UI/UX routing.</li>
+      <li>Ships an <code>AGENTS.md</code> law file, 13 document templates (PRD, SDD, ADR, OpenAPI, STRIDE, runbook, lessons), a vendored security-audit skill, and idempotent device installers that land skills in the cross-agent <code>~/.agents/skills</code> standard so ZCode, Codex, and Claude-style readers all pick it up.</li>
     </ul>
   </div>
 

@@ -17,14 +17,6 @@
         "/llms.txt",
         "/agents.json"
       ]
-    },
-    {
-      "domain": "nuvayro.mzahran.tech",
-      "role": "studio site (Nuvayro — Software Solutions)",
-      "files": [
-        "/llms.txt",
-        "/agents.json"
-      ]
     }
   ],
   "contact": {

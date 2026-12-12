@@ -11,29 +11,36 @@
 - GitHub: https://github.com/Zahrannnn
 - LinkedIn: https://linkedin.com/in/zahran-numberone
 - Portfolio: https://mzahran.tech
-- Studio: https://nuvayro.mzahran.tech
 
 ## Summary
-Full Stack Engineer shipping six production enterprise systems in parallel at RICOH Europe (CORELIA program), end to end: React 19 and Next.js front ends backed by NestJS and ASP.NET Core services, plus agentic AI systems (LangGraph pipelines, LLM tool-calling with SSE streaming) gated by automated test suites (504 and 409 tests on the latest two platforms). Arabic-first RTL product craft as a native speaker. Open-source contributor to shadcn/ui. Solo founder of Nuvayro, a software solutions studio.
+Full Stack Engineer shipping six production enterprise systems in parallel at RICOH Europe (CORELIA program), end to end: React 19 and Next.js front ends backed by NestJS and ASP.NET Core services, plus agentic AI systems (LangGraph pipelines, LLM tool-calling with SSE streaming) gated by automated test suites (504 and 409 tests on the latest two platforms). Arabic-first RTL product craft as a native speaker. Open-source contributor to shadcn/ui.
 
 ## Current position
 - Full Stack Engineer at RICOH Europe (CORELIA), Cairo — since Nov 2025.
-- Founder & Full Stack Engineer at Nuvayro — since Oct 2026.
 
 ## Experience
-- RICOH Europe (CORELIA) — Full Stack Engineer (2025-11 → present): six parallel production systems (real-time tailgating detection, 3D building viewer, invoice management, Blazor invoice control, NLP tooling) for European operations; authored the team's Next.js frontend platform.
-- Nuvayro — Founder & Full Stack Engineer (2026-10 → present): fixed-scope client products; UN/UNIDO-affiliated M&E platform with 400+ tests, nationwide workshop registry, Arabic RTL e-commerce.
+- RICOH Europe (CORELIA) — Full Stack Engineer (2025-11 → present): six parallel production systems for European operations (real-time tailgating detection, 3D building viewer, Blazor Server supplier-invoice control platform, invoice management, NLP tooling); authored the team's Next.js frontend platform and a portable agent development workflow.
 - NedSwiss — Full Stack Engineer (2025-02 → 2025-11, remote): multilingual CRM dashboard (Next.js 15, TanStack, Recharts) + marketing site (GSAP, Lenis, next-intl, Turbopack).
 - GDSC Shorouk Academy — Frontend Lead (2023-08 → 2025-06): React/Next.js/TypeScript workshops for 50+ students.
 
 ## Selected projects
-- MAC-Egypt — UNIDO/NOU/EED M&E platform for Egypt's mobile air-conditioning sector, delivered via Nuvayro: field surveys, machine-scored selection, bilingual reporting, 409 tests gating CI/CD, live at https://rac-egypt.mzahran.tech
-- Medical System — Gov Healthcare Insurance Portal: production government portal (citizen/doctor/admin), Next.js 16 + React 19 + TanStack + Zod, AR/EN RTL.
-- Nabdh Platform: home-nursing marketplace backend (NestJS 10, MongoDB 2dsphere geospatial, WebSocket, MinIO S3, Docker).
-- agentic-shop: multi-agent shopping pipeline (FastAPI + LangGraph + SSE streaming, 504 passing tests).
+- MAC-Egypt — UNIDO/NOU/EED M&E platform for Egypt's mobile air-conditioning sector: field surveys, machine-scored selection, bilingual reporting, 409 tests gating CI/CD, live at https://rac-egypt.mzahran.tech
+- Tailgating Detection System — real-time surveillance dashboard (RICOH): live MJPEG streaming, license-plate OCR workflows, anomaly/history views, RBAC, audit trails; JWT with refresh across three REST APIs (surveillance v6, OCR, MOT); Redux Toolkit plus TanStack Query split by concern.
+- AGL Invoices Processor — OCR invoice verification pipeline (RICOH): SharePoint/email/upload intake, OCR extraction, JSON plus legacy CFFFRE formatting, side-by-side verification workbench (tabbed multi-doc editor, inline PDF, split-view), document classification, job-status timeline, BOL support, automatic AS400 ingestion.
+- 3D Building and Space Viewer — multi-mode property walkthrough (RICOH): Dollhouse, Panorama, and Split modes with room-aware navigation, delta-construction comparison across capture dates, progressive panorama preloading (React Three Fiber 9, three.js, GSAP, Framer Motion).
+- Qalam Vision — Arabic/multilingual NLP keyword-extraction interface (RICOH): dropzone upload, processing-status polling, markdown-rendered extraction reports, joyride onboarding, Label Studio annotation integration.
+- RicohFacturation: French-first supplier invoice control platform (Blazor Server, .NET 9, PostgreSQL, LinqToDB, FluentMigrator, FR/EN i18n). 29-definition control catalog with an async job engine, C1/C2 calculators behind a rules-approved gate (no invented KPIs), three audited multi-provider phases with ADRs; custom Tailwind v4 design system with bUnit/xUnit FE tests.
+- Meapal LogBook — daily activity platform for RICOH/Corelia teams: pay-period pacing against 160h target, Fri/Sat-aware streaks, recurring templates, three role surfaces, optimistic CRUD with undo toasts and crash-recovery drafts (React 19, Vite, TanStack Query, Tailwind v4).
+- CORELIA Next Boilerplate — authored the team's Next.js 16 frontend platform: feature-first folders plus scaffolder CLI, typed routes, Zod 4 at every boundary, Vitest 4 plus Playwright, AGENTS.md plus agent-playbook, single verify gate, Docker behind Nginx via GitLab CI; paired with a setup-vite twin.
+- ricoh-workflow: portable agent-neutral development workflow used across the team (4 phases with completion gates, 13 doc templates, AGENTS.md law, security-audit skill, cross-agent installer).
 - OZ Uniform Store: Arabic-first RTL e-commerce with .NET 10 backend, Hangfire, Bosta shipping — in production.
-- Wasla CRM: multi-tenant SaaS CRM (Next.js 15, ASP.NET Core 8, SignalR, Llama-3.3/Qwen tool-calling, sub-100ms toxicity moderation, Stripe & Paymob).
+- Wasla CRM: multi-tenant SaaS CRM (Next.js 15, ASP.NET Core 8, SignalR, Llama-3.3/Qwen tool-calling, sub-100ms toxicity moderation, Stripe and Paymob).
+- Nabdh Platform: home-nursing marketplace backend (NestJS 10, MongoDB 2dsphere geospatial, WebSocket, MinIO S3, Docker).
+- Medical System — Gov Healthcare Insurance Portal: production government portal (citizen/doctor/admin), Next.js 16 plus React 19, TanStack, Zod, AR/EN RTL.
+- agentic-shop: multi-agent shopping pipeline (FastAPI plus LangGraph, SSE streaming, 504 passing tests).
 - Gym Management API: ASP.NET Core 8 API with cryptographic QR check-in and concurrency-safe session deduction.
+- CyrusLearn: e-learning platform with 3D labs (React 19, React Three Fiber), WE Innovative Hackathon.
+- AI-Powered Translation Platform: multilingual SaaS with Paymob billing (Next.js).
 
 ## Skills
 - Languages: TypeScript, JavaScript (ES6+), C#, Python, SQL
