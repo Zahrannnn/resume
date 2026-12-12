@@ -128,7 +128,7 @@
   <h2>Technical Skills</h2>
   <p><b>Languages:</b> TypeScript, JavaScript (ES6+), Python, SQL</p>
   <p><b>React 19, Next.js 15/16 (App Router, Server Components), TypeScript, JavaScript ES6+ (ESNext), modern browser APIs (SSE streaming, MediaDevices, Intersection Observer, WebSockets), responsive mobile-first design, reusable component libraries &amp; design tokens (Shadcn / Radix UI, Tailwind CSS v4), state management (Redux Toolkit, Zustand, TanStack Query/Form, virtualized tables), design collaboration from wireframes to release (Figma-to-code, prototyping), RESTful API integration with secure JWT auth &amp; RBAC; push notifications &amp; cloud messaging (web push), accessibility (WCAG 2.1 AA) &amp; cross-browser compatibility, performance optimization (bundle analysis, code splitting, Core Web Vitals), RTL + next-intl i18n</p>
-  <p><b>Backend &amp; APIs (working knowledge):</b> Express, NestJS, ASP.NET Core, EF Core, MongoDB, SQL Server, PostgreSQL, Prisma, REST API contracts, SignalR/WebSockets</p>
+  <p><b>Backend &amp; APIs (working knowledge):</b> Express, NestJS, ASP.NET Core, EF Core, Sequelize, MongoDB, MySQL, SQL Server, PostgreSQL, Prisma, REST API contracts, SignalR/WebSockets</p>
   <p><b>AI &amp; Integrations:</b> LangGraph multi-agent pipelines, LLM tool-calling + SSE streaming, HuggingFace Transformers (Llama 3, Qwen 2.5, Whisper, DistilBERT), Google Gemini</p>
   <p><b>Tailwind CSS v4, Shadcn / Radix UI design system, Ant Design, Framer Motion, GSAP, Lenis, RTL + next-intl i18n, WCAG accessibility</b></p>
   <p><b>Git (pull requests, code reviews), GitHub Actions &amp; GitLab CI/CD with quality gates, Vitest (390+ tests), React Testing Library, Playwright E2E, Zod, Swagger/OpenAPI, Vite &amp; Turbopack build tooling with bundle analysis, Docker &amp; docker-compose, Vercel + containerized cloud deployment, Lighthouse &amp; performance profiling, code-standards ownership</b></p>
@@ -380,13 +380,16 @@
 
   <div class="item">
     <div class="item-head">
-      <span class="item-title">Gym Management API</span>
-      <span class="item-date">Aug 2026</span>
+      <span class="item-title">Pyramidz API — Owners Portal Backend for a Residential Compound <span class="loc">(client)</span></span>
+      <span class="item-date">2026</span>
     </div>
-    <div class="stack">ASP.NET Core 8, EF Core, SQL Server, xUnit, Swagger/OpenAPI</div>
+    <div class="stack">Node.js, Express, MySQL 8, Sequelize + Umzug migrations, Joi, JWT access/refresh, Argon2id, AES-256-GCM, Jest (48 suites), Swagger, PM2, Docker Compose, ESLint (Airbnb) + Husky</div>
     <ul>
-      <li>Single-tenant gym subscription API with cryptographic QR check-in: atomic session deduction under concurrency (SQL applocks + conditional updates), preventing negative balances.</li>
-      <li>Time-based and per-sale session-credit subscriptions, RFC 7807 errors with machine-readable reason codes, structured logging, health checks, and an xUnit test suite.</li>
+      <li>Backend REST API for the owners/residents mobile app of an Egyptian residential compound: registration with phone + OTP (BeOn SMS/WhatsApp), National-ID verification against the client's Odoo ERP, unit finances (installments and payments), invitations, guest one-time QR, notifications, tickets/complaints, CMS, and EOI lead capture. Role model of owner, renter, family member, and guest, server-derived from National ID or invitation code.</li>
+      <li>Gate access provisioning to Suprema BioStar 2: every write goes through a MySQL-backed job queue with retry and backoff (approval-before-provisioning, one-time-guest enforcement, same-identity card rotation), QR payloads AES-256-GCM encrypted, upstream TLS pinned by fingerprint, legacy identities disabled rather than deleted.</li>
+      <li>Led a hybrid takeover of the client's live production database: 1,051 real users adopted in place with additive-only migrations (legacy columns never dropped or rewritten), plaintext passwords hashed to Argon2id at import, renters and family members merged into unified membership rows, and a dry-run-first idempotent import script. Legacy PHP portal frozen at cutover.</li>
+      <li>Swapped the boilerplate's MongoDB/Mongoose layer for MySQL 8 + Sequelize (ADR-0005) and pinned a portal-surface vs admin-surface ownership fence (ADR-0007) with a handed-over OpenAPI contract for the admin team. Centralized error handling with machine-code envelopes, rate-limited auth routes, Helmet security headers, and XSS sanitizing.</li>
+      <li>48 test suites (25 unit, 23 DB-backed integration against real MySQL via an isolated test schema); BioStar, Odoo, and the OTP provider always mocked at service boundaries, no live network calls in tests.</li>
     </ul>
   </div>
 

@@ -38,14 +38,14 @@ Full Stack Engineer shipping six production enterprise systems in parallel at RI
 - Nabdh Platform: home-nursing marketplace backend (NestJS 10, MongoDB 2dsphere geospatial, WebSocket, MinIO S3, Docker).
 - Medical System — Gov Healthcare Insurance Portal: production government portal (citizen/doctor/admin), Next.js 16 plus React 19, TanStack, Zod, AR/EN RTL.
 - agentic-shop: multi-agent shopping pipeline (FastAPI plus LangGraph, SSE streaming, 504 passing tests).
-- Gym Management API: ASP.NET Core 8 API with cryptographic QR check-in and concurrency-safe session deduction.
+- Pyramidz API — owners-portal backend for an Egyptian residential compound (client, Node.js, Express, MySQL 8, Sequelize, Jest 48 suites): phone + OTP registration with BeOn, National-ID verification against Odoo ERP, unit finances (installments/payments), invitations, guest one-time QR, tickets, CMS, EOI. Gate access provisioning to Suprema BioStar 2 through a MySQL job queue with retry/backoff, AES-256-GCM QR payloads, TLS fingerprint pinning. Led a hybrid takeover of the client's live production DB (1,051 real users adopted in place, additive-only migrations, Argon2id password hashing at import, dry-run-first idempotent importer); portal vs admin surface ownership fence with a handed-over OpenAPI contract.
 - CyrusLearn: e-learning platform with 3D labs (React 19, React Three Fiber), WE Innovative Hackathon.
 - AI-Powered Translation Platform: multilingual SaaS with Paymob billing (Next.js).
 
 ## Skills
 - Languages: TypeScript, JavaScript (ES6+), C#, Python, SQL
 - Frontend: React, Next.js, Redux Toolkit, Zustand, TanStack Query/Table/Form, React Three Fiber
-- Backend: NestJS, ASP.NET Core, EF Core, MongoDB, SQL Server, PostgreSQL, SignalR, WebSockets, Hangfire
+- Backend: Express, NestJS, ASP.NET Core, EF Core, Sequelize, MongoDB, MySQL, SQL Server, PostgreSQL, SignalR, WebSockets, Hangfire
 - AI: LangGraph multi-agent pipelines, LLM tool-calling + SSE streaming, HuggingFace Transformers, Google Gemini
 - Styling & UI: Tailwind CSS v4, Shadcn/Radix, Framer Motion, GSAP, Lenis, RTL + next-intl i18n
 - Tools: Git, Docker, Vitest, xUnit, Zod, Swagger/OpenAPI, Stripe, Paymob, CI/CD

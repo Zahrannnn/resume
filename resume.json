@@ -287,15 +287,23 @@
       ]
     },
     {
-      "name": "Gym Management API",
-      "startDate": "2026-08-01",
-      "description": "Single-tenant gym subscription API with cryptographic QR check-in: atomic session deduction under concurrency (SQL applocks + conditional updates), preventing negative balances. Time-based and per-sale session-credit subscriptions, RFC 7807 errors with machine-readable reason codes, structured logging, health checks, and an xUnit test suite.",
+      "name": "Pyramidz API — Owners Portal Backend for a Residential Compound (client)",
+      "startDate": "2026-01-01",
+      "description": "Backend REST API for the owners/residents mobile app of an Egyptian residential compound (Node.js, Express, MySQL 8, Sequelize + Umzug): phone + OTP registration via BeOn, National-ID verification against the client's Odoo ERP, unit finances (installments/payments), invitations, guest one-time QR, notifications, tickets/complaints, CMS, EOI lead capture. Gate access provisioning to Suprema BioStar 2 through a MySQL-backed job queue with retry/backoff, AES-256-GCM encrypted QR payloads, TLS fingerprint pinning. Led a hybrid takeover of the client's live production DB: 1,051 real users adopted in place with additive-only migrations, plaintext passwords hashed to Argon2id at import, dry-run-first idempotent importer. Swapped MongoDB/Mongoose for MySQL/Sequelize (ADR-0005); portal vs admin surface ownership fence with a handed-over OpenAPI contract (ADR-0007). 48 Jest suites (25 unit, 23 DB-backed integration).",
       "highlights": [
-        "ASP.NET Core 8",
-        "EF Core",
-        "SQL Server",
-        "xUnit",
-        "Swagger/OpenAPI"
+        "Node.js",
+        "Express",
+        "MySQL 8",
+        "Sequelize",
+        "Umzug",
+        "Joi",
+        "JWT",
+        "Argon2id",
+        "AES-256-GCM",
+        "Jest",
+        "Swagger",
+        "PM2",
+        "Docker Compose"
       ]
     },
     {
@@ -351,6 +359,9 @@
     {
       "name": "Backend",
       "keywords": [
+        "MySQL",
+        "Sequelize",
+        "Express",
         "NestJS",
         "ASP.NET Core",
         "EF Core",
