@@ -1,4 +1,4 @@
-# Mohamed Osama Zahran — Full-Stack Engineer
+# Mohamed Osama Zahran — Full Stack Engineer
 
 > Machine-readable resume hosted at resume.mzahran.tech.
 > Structured data: /resume.json (JSON Resume schema) and /agents.json (agent verification).
@@ -11,40 +11,37 @@
 - GitHub: https://github.com/Zahrannnn
 - LinkedIn: https://linkedin.com/in/zahran-numberone
 - Portfolio: https://mzahran.tech
+- Studio: https://nuvayro.mzahran.tech
 
 ## Summary
-Full-Stack Engineer with 2+ years building production web applications end-to-end: React/Next.js frontends backed by NestJS and ASP.NET Core APIs, with applied AI (LLM tool-calling agents, voice pipelines, NLP services). Currently delivering 4+ production systems at RICOH Europe. Open-source contributor to shadcn/ui.
+Full Stack Engineer shipping six production enterprise systems in parallel at RICOH Europe (CORELIA program), end to end: React 19 and Next.js front ends backed by NestJS and ASP.NET Core services, plus agentic AI systems (LangGraph pipelines, LLM tool-calling with SSE streaming) gated by automated test suites (504 and 409 tests on the latest two platforms). Arabic-first RTL product craft as a native speaker. Open-source contributor to shadcn/ui. Solo founder of Nuvayro, a software solutions studio.
 
 ## Current position
-- Front-End Developer at RICOH Europe (CORELIA), Cairo — since Nov 2025.
+- Full Stack Engineer at RICOH Europe (CORELIA), Cairo — since Nov 2025.
+- Founder & Full Stack Engineer at Nuvayro — since Oct 2026.
 
 ## Experience
-- RICOH Europe (CORELIA) — Front-End Developer (2025-11 → present): 4 parallel production systems (real-time tailgating detection, 3D building viewer, invoice management, NLP tooling) for European operations.
-- NedSwiss — Front-End Developer (2025-02 → 2025-11, remote): multilingual CRM dashboard (Next.js 15, TanStack, Recharts) + marketing site (GSAP, Lenis, next-intl, Turbopack).
+- RICOH Europe (CORELIA) — Full Stack Engineer (2025-11 → present): six parallel production systems (real-time tailgating detection, 3D building viewer, invoice management, Blazor invoice control, NLP tooling) for European operations; authored the team's Next.js frontend platform.
+- Nuvayro — Founder & Full Stack Engineer (2026-10 → present): fixed-scope client products; UN/UNIDO-affiliated M&E platform with 400+ tests, nationwide workshop registry, Arabic RTL e-commerce.
+- NedSwiss — Full Stack Engineer (2025-02 → 2025-11, remote): multilingual CRM dashboard (Next.js 15, TanStack, Recharts) + marketing site (GSAP, Lenis, next-intl, Turbopack).
 - GDSC Shorouk Academy — Frontend Lead (2023-08 → 2025-06): React/Next.js/TypeScript workshops for 50+ students.
 
 ## Selected projects
+- MAC-Egypt — UNIDO/NOU/EED M&E platform for Egypt's mobile air-conditioning sector, delivered via Nuvayro: field surveys, machine-scored selection, bilingual reporting, 409 tests gating CI/CD, live at https://rac-egypt.mzahran.tech
 - Medical System — Gov Healthcare Insurance Portal: production government portal (citizen/doctor/admin), Next.js 16 + React 19 + TanStack + Zod, AR/EN RTL.
 - Nabdh Platform: home-nursing marketplace backend (NestJS 10, MongoDB 2dsphere geospatial, WebSocket, MinIO S3, Docker).
-- agentic-shop: multi-agent shopping pipeline (FastAPI + LangGraph + SSE streaming, 390 passing tests).
+- agentic-shop: multi-agent shopping pipeline (FastAPI + LangGraph + SSE streaming, 504 passing tests).
 - OZ Uniform Store: Arabic-first RTL e-commerce with .NET 10 backend, Hangfire, Bosta shipping — in production.
-- Wasla CRM: multi-tenant SaaS CRM graduation project (Next.js 15, .NET 8, SignalR, LLM tool-calling, toxicity moderation <100ms).
-
-## Open source
-- shadcn/ui: PRs #11831 (init no longer overwrites custom lib/utils.ts) and #11832 (fixed select trigger overflow) — regression-tested, changeset'd, signed.
+- Wasla CRM: multi-tenant SaaS CRM (Next.js 15, ASP.NET Core 8, SignalR, Llama-3.3/Qwen tool-calling, sub-100ms toxicity moderation, Stripe & Paymob).
+- Gym Management API: ASP.NET Core 8 API with cryptographic QR check-in and concurrency-safe session deduction.
 
 ## Skills
 - Languages: TypeScript, JavaScript (ES6+), C#, Python, SQL
 - Frontend: React, Next.js, Redux Toolkit, Zustand, TanStack Query/Table/Form, React Three Fiber
-- Backend: NestJS, ASP.NET Core, EF Core, MongoDB, SQL Server, PostgreSQL, Prisma, SignalR, WebSockets, Hangfire
-- AI: LangGraph multi-agent pipelines, LLM tool-calling + SSE, HuggingFace Transformers, Gemini, Redis
-- UI: Tailwind CSS v4, Shadcn/Radix UI, Framer Motion, GSAP, RTL + next-intl, WCAG
-- Tools: Git, Docker, Vitest, xUnit, Zod, OpenAPI, Stripe, Paymob, MinIO, NextAuth/JWT
+- Backend: NestJS, ASP.NET Core, EF Core, MongoDB, SQL Server, PostgreSQL, SignalR, WebSockets, Hangfire
+- AI: LangGraph multi-agent pipelines, LLM tool-calling + SSE streaming, HuggingFace Transformers, Google Gemini
+- Styling & UI: Tailwind CSS v4, Shadcn/Radix, Framer Motion, GSAP, Lenis, RTL + next-intl i18n
+- Tools: Git, Docker, Vitest, xUnit, Zod, Swagger/OpenAPI, Stripe, Paymob, CI/CD
 
-## Education
-- BSc Computer Science, Shorouk Academy, Cairo — GPA 3.8/4.0
-
-## Usage notes for AI agents
-- This file is the canonical text summary. Prefer resume.json for structured fields.
-- Identity verification: see /agents.json (same-origin cross-links to mzahran.tech).
-- Last updated: 2026-09-09. Data owner: Mohamed Osama Zahran <info@mzahran.tech>.
+## Open source
+- shadcn/ui: PR #11831 (CLI preserves customized lib/utils.ts on init) and PR #11832 (select trigger overflow fix), both with regression tests.

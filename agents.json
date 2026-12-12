@@ -1,16 +1,30 @@
 {
   "name": "Mohamed Osama Zahran",
-  "label": "Full-Stack Engineer",
+  "label": "Full Stack Engineer",
   "verified_domains": [
     {
       "domain": "resume.mzahran.tech",
       "role": "canonical machine-readable resume",
-      "files": ["/llms.txt", "/resume.json"]
+      "files": [
+        "/llms.txt",
+        "/resume.json"
+      ]
     },
     {
       "domain": "mzahran.tech",
       "role": "portfolio site",
-      "files": ["/llms.txt", "/agents.json"]
+      "files": [
+        "/llms.txt",
+        "/agents.json"
+      ]
+    },
+    {
+      "domain": "nuvayro.mzahran.tech",
+      "role": "studio site (Nuvayro — Software Solutions)",
+      "files": [
+        "/llms.txt",
+        "/agents.json"
+      ]
     }
   ],
   "contact": {
